@@ -15,13 +15,13 @@
     "configure:vercel": "node scripts/configure-project.mjs"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite": "^0.6.3",
     "@neondatabase/serverless": "^1.2.2",
     "@sanity/image-url": "^2.2.0",
     "framer-motion": "^14.14.0",
-    "lucide-react": "^1.86.0",
-    "next": "16.5.0",
-    "next-sanity": "^13.5.1",
+    "lucide-react": "^1.93.0",
+    "next": "16.5.2",
+    "next-sanity": "^13.5.2",
     "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -33,7 +33,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
-    "eslint-config-next": "16.5.0",
+    "eslint-config-next": "16.5.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
